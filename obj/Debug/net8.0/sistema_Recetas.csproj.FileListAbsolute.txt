@@ -1,0 +1,9 @@
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.csproj.AssemblyReference.cache
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\rpswa.dswa.cache.json
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.GeneratedMSBuildEditorConfig.editorconfig
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.AssemblyInfoInputs.cache
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.AssemblyInfo.cs
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.csproj.CoreCompileInputs.cache
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.MvcApplicationPartsAssemblyInfo.cache
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.RazorAssemblyInfo.cache
+G:\UNIANDES 2025\APLICACIONES WEB\sistema_Resetas\obj\Debug\net8.0\sistema_Recetas.RazorAssemblyInfo.cs

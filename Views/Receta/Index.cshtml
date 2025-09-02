@@ -1,0 +1,36 @@
+﻿@model IEnumerable<RecetaModel>
+
+@{
+    ViewData["Title"] = "Recetas";
+}
+
+<h1>Recetas</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Crear Nueva Receta</a>
+</p>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Tiempo de preparación</th>
+            <th>Dificultad</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Nombre)</td>
+                <td>@Html.DisplayFor(modelItem => item.TiempoPreparacion) minutos</td>
+                <td>@Html.DisplayFor(modelItem => item.Dificultad)</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.RecetaId" class="btn btn-sm btn-warning">Editar</a>
+                    <a asp-action="Details" asp-route-id="@item.RecetaId" class="btn btn-sm btn-info">Detalles</a>
+                    <a asp-action="Delete" asp-route-id="@item.RecetaId" class="btn btn-sm btn-danger">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

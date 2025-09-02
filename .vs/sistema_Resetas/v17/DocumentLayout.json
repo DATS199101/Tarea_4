@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\UNIANDES 2025\\APLICACIONES WEB\\sistema_Resetas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{196992BE-8CB8-4DFE-8B14-9F4787EC3A59}|sistema_Recetas.csproj|g:\\uniandes 2025\\aplicaciones web\\sistema_resetas\\migrations\\inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{196992BE-8CB8-4DFE-8B14-9F4787EC3A59}|sistema_Recetas.csproj|solutionrelative:migrations\\inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Inicial.cs",
+              "DocumentMoniker": "G:\\UNIANDES 2025\\APLICACIONES WEB\\sistema_Resetas\\Migrations\\Inicial.cs",
+              "RelativeDocumentMoniker": "Migrations\\Inicial.cs",
+              "ToolTip": "G:\\UNIANDES 2025\\APLICACIONES WEB\\sistema_Resetas\\Migrations\\Inicial.cs",
+              "RelativeToolTip": "Migrations\\Inicial.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T03:59:15.23Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
